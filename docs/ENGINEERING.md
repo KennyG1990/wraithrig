@@ -41,6 +41,8 @@ The [original project charter/hub source](specification/PROJECT-CHARTER-SOURCE.m
 
 ## Preserved process and boundaries
 
+Read the [preserved shared workflow and original source snapshots](https://github.com/KennyG1990/Dev/blob/main/docs/engineering/WORKFLOW.md). Project specifications and existing local ownership/gates retain their scope; only recording destinations change.
+
 Keep the existing requirement IDs, proposed thresholds, acceptance matrices, owner decisions and release gates. Plan/reconcile before implementation; report exact changed requirements, actual tests and remaining limits. Proposed, approved, built, locally tested, published and live-verified are distinct. A source snapshot does not prove live behavior.
 
 Keep offline operation, honest missing/held tracking, separate Play/Capture transforms, explicit arming and input release, the original rig/export path, and the scope/cost/privacy decision boundaries. Documentation-only migration runs no camera, game, model, GPU, installer or service.
@@ -49,7 +51,7 @@ Maintain the existing source allowlist. Exclude scratch data, model payloads, re
 
 ## Source reconciliation and maintenance
 
-- Twelve connected Notion pages were fetched; six specification chapters plus the research and three-part POC pack are accounted for. Existing GitHub research was reused with its missing follow-up link added.
+- Twelve project Notion pages were fetched; linked common workflow requirements were also read and preserved in the private shared workflow record. six specification chapters plus the research and three-part POC pack are accounted for. Existing GitHub research was reused with its missing follow-up link added.
 - No native file blocks, unknown blocks or truncation markers were observed in those page fetches. Ordinary comment checks returned no comments. Suggested-edit discovery is unavailable (`upgrade_required`): preserve source URLs; do not claim inaccessible suggestions were migrated.
 - Body/gait source is reported local and postdates the published snapshot. [Issue #2](https://github.com/KennyG1990/wraithrig/issues/2) records this discrepancy; do not report it as published code.
 - Historical claims that the repository did not exist are superseded by the verified private repository and `main` history. Historical hardware tests retain their original scope and dates.

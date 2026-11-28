@@ -6,7 +6,6 @@
 
 <b>Status:</b> Specification v0.1 · decision and reference register. <b>Prepared:</b> 2026-11-14. This page distinguishes confirmed intent, proposed engineering choices, and unresolved questions.
 
-<table-of-contents />
 
 ## 1. What is established, and what is still a proposal?
 

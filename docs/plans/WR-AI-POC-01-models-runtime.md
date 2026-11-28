@@ -6,7 +6,6 @@
 
 <b>WR-AI-POC-01 / G2–G4 model recipe.</b> Research checked 2026-11-23. These are exact selected configurations to qualify locally. No model was installed or run on the user's PC during this documentation task.
 
-<table-of-contents />
 
 ## 1. Selected models and the reasoning
 

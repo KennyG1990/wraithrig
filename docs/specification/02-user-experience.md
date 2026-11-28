@@ -10,7 +10,6 @@
 
 During a face loss, the preview estimates pose while matching points remain sufficient. <b>Points tracked</b> gives the share and count. Green dots are current matches and red rings show unmatched points at their last confirmed positions. If the fit fails, the preview holds the last usable pose for up to 0.75 seconds and then clears it. <b>Record tracking losses</b> saves PNG and JSON evidence locally when enabled. The F8 Forza head-look trial is available in the preview. Full takes and animation export remain planned.
 
-<table-of-contents />
 
 ## 1. Experience goals
 

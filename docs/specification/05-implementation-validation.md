@@ -6,7 +6,6 @@
 
 <b>Status:</b> Specification v0.1 · proposed delivery plan. <b>Prepared:</b> 2026-11-14. The local head preview is implemented. Qualification and the delivery gates below remain open.
 
-<table-of-contents />
 
 ## 1. What this plan must deliver
 
