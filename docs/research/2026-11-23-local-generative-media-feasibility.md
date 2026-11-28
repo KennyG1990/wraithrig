@@ -4,9 +4,9 @@
 
 **Recorded:** 2026-11-23 · America/Toronto.
 
-**Notion research page:** [Read the matching Notion record](https://app.notion.com/p/4224618ed15b818492f8d461e6d4c876?pvs=204).
+**Original Notion source (history/input):** [Read the retained source](https://app.notion.com/p/4224618ed15b818492f8d461e6d4c876?pvs=204).
 
-**Project home:** [WraithRig — Offline Motion Studio](https://app.notion.com/p/4184618ed15b81a7af53ca639b6cf59b).
+**Engineering entry point:** [Current records and task recovery](../ENGINEERING.md).
 
 ## 1. Answer and status
 
@@ -156,3 +156,7 @@ External sources were checked during the discussion on **2026-11-23, America/Tor
 - Separates confirmed upstream facts, unknown commercial-app internals, proposed integration ideas, and future validation.
 - Publishes matching research in the WraithRig Notion project and GitHub documentation, with navigation links.
 - Does not install models, train adapters, modify application behavior, or claim an approved scope change.
+
+## Follow-up source reconciliation — 2026-11-28
+
+The Notion counterpart added a 2026-11-23 follow-up linking the [WR-AI-POC-01 execution pack](../plans/WR-AI-POC-01.md), including its capture/replay, motion-fidelity and integration gates. The generic model examples above remain background options, not prerequisites for that trial. The pack is documented; installation and local tests are not claimed. Related project contracts: [architecture](../specification/03-architecture.md), [animation](../specification/04-animation-pipeline.md). Current trial status is maintained only in [issue #3](https://github.com/KennyG1990/wraithrig/issues/3).
