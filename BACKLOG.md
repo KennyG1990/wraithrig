@@ -1,5 +1,9 @@
 # WraithRig backlog
 
+> **SUPERSEDED AS CURRENT TRACKING — 2026-11-28T16:35:19-05:00 (America/Toronto).** Current ownership, status, acceptance and next actions are in the [engineering index and owning GitHub issues](docs/ENGINEERING.md). The material below is retained historical evidence. Its repository-missing claims and old Notion maintenance requirements are superseded; do not use them to infer today's code, claims or authorization.
+
+## Historical record
+
 ## WP-01 — Qualification
 
 **Status: PARTIAL (2026-11-15).** Both webcam modes delivered their nominal rates with Low Light Compensation off. The head probe processed every received frame. Ken confirmed the initial live preview on his screen. Sustained valid face coverage, live review of the new pose hold, offline packaging, game, and rig qualification are open.

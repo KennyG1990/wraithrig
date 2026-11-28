@@ -1,5 +1,9 @@
 # WraithRig session handoff
 
+> **SUPERSEDED AS CURRENT TRACKING — 2026-11-28T16:35:19-05:00 (America/Toronto).** Current ownership, status, acceptance and next actions are in the [engineering index and owning GitHub issues](docs/ENGINEERING.md). The material below is retained historical evidence. Its repository-missing claims and old Notion maintenance requirements are superseded; do not use them to infer today's code, claims or authorization.
+
+## Historical record
+
 WP-01 is PARTIAL. See [BACKLOG.md](BACKLOG.md) for the timed camera and pose counts. The workspace has no Git checkout. Local dependencies and the face model are staged in `.tmp/camera-fps`.
 
 Ken confirmed the original live preview worked well on his screen. Reopen with [Open Capture Preview.cmd](<Open Capture Preview.cmd>) to load the updated menu and hold behavior. The existing app process may show the old UI until restarted. The camera starts off. Click **Start camera**, verify the overlay, turn until tracking is briefly lost, verify **Pose held** and a steady amber orientation, then face forward and verify it resumes. If tracking is absent for more than 750 ms, verify **Tracking lost** and no assumed orientation. In **Settings**, open **Performance** to see the counters explained. After stopping the preview, **C922 camera controls → Camera Control** exposes Low Light Compensation. No need to change the setting during the eyeball check.
