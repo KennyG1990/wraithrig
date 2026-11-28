@@ -2,7 +2,7 @@
 
 **DOCUMENTATION CUTOVER — effective 2026-11-28T16:35:19-05:00 (America/Toronto).**
 
-Read [docs/ENGINEERING.md](docs/ENGINEERING.md) before project work. This private repository is the authoritative home for WraithRig engineering specifications, research, decisions and operating instructions. The owning GitHub issue holds current task acceptance links, status, ownership, blockers and checkpoint. Notion is maintained by the documentation-maintenance role as a concise summary/reference.
+Read [docs/ENGINEERING.md](docs/ENGINEERING.md) before project work. This private repository is the authoritative home for WraithRig engineering specifications, research, decisions and operating instructions. **GitHub issues are the task record:** current acceptance links, status, ownership, blockers and checkpoint. **Notion is read-only for development agents** and is maintained by the documentation-maintenance role as a published summary/reference.
 
 ## Recover the task explicitly
 
