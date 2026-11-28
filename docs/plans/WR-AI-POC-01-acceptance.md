@@ -6,7 +6,6 @@
 
 <b>WR-AI-POC-01 / authoritative acceptance and evidence plan.</b> Prepared 2026-11-23. <b>All tests are NOT RUN.</b> The numbers below are proposed engineering thresholds chosen before execution; they are not vendor promises or measurements.
 
-<table-of-contents />
 
 ## 1. Four independent verdicts
 

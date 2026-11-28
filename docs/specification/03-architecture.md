@@ -8,7 +8,6 @@
 
 <b>Current prototype · </b><b>2026-11-16</b><b>.</b> A bounded Windows camera worker uses FFmpeg DirectShow and a Windows-format retry. Local Face Landmarker runs synchronously. The preview separates observed transforms, evidence-supported partial estimates and brief holds. The diagnostic writer captures evaluated misses with model and per-point provenance only when enabled. An isolated Forza yaw helper reads observed states by pipe. Body and hands, MotionFrame v1, full takes and animation handoff remain planned. See [05 — Implementation Plan & Validation](https://github.com/KennyG1990/wraithrig/blob/main/docs/specification/05-implementation-validation.md).
 
-<table-of-contents />
 
 ## 1. Architecture intent
 

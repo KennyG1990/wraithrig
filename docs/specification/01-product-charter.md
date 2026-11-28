@@ -6,7 +6,6 @@
 
 <b>Status:</b> Specification v0.1 · proposed implementation design, except requirements explicitly identified as user intent. <b>Prepared:</b> 2026-11-14. Initial camera and head preview evidence is tracked in [05 — Implementation Plan & Validation](https://github.com/KennyG1990/wraithrig/blob/main/docs/specification/05-implementation-validation.md). The requirement statuses still follow their release acceptance criteria.
 
-<table-of-contents />
 
 ## 1. Purpose and plain-language explanation
 

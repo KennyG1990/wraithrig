@@ -6,7 +6,6 @@
 
 <b>WR-AI-POC-01 / G0–G1 implementation contract.</b> Prepared 2026-11-23. This page specifies proposed work and tests; it does not assert that recording or replay has been implemented.
 
-<table-of-contents />
 
 ## 1. Reconcile the actual source first
 

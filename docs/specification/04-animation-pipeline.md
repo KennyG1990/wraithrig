@@ -6,7 +6,6 @@
 
 <b>Status:</b> Engineering proposal v0.1 · animation pipeline implementation not started. <b>Prepared:</b> 2026-11-14. Exact packages, interfaces, and versions must be qualified against an actual build before support is claimed.
 
-<table-of-contents />
 
 ## 1. What the animation workflow must produce
 

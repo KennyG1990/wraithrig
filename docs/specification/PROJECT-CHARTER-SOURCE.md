@@ -72,7 +72,7 @@ Read the Product and Features chapter first, then Architecture and Data Contract
 
 Use requirement IDs in work items and test evidence. Keep intended design, implemented behaviour, and measured results distinct. Record a design change with its reason and affected requirements; do not silently remove one of the two product workflows to simplify implementation.
 
-Workspace context: [Notion Project Operating System — Agent Workflow Standard](https://app.notion.com/p/3ad4618ed15b811f81c3c1e46f6692b4). This new project's own specification supplies its scope; unrelated project backlogs and holds are not imported.
+Workspace workflow: [preserved engineering operating contract and original sources](https://github.com/KennyG1990/Dev/blob/main/docs/engineering/WORKFLOW.md). This new project's own specification supplies its scope; unrelated project backlogs and holds are not imported.
 
 ## Research and future extensions
 
@@ -86,7 +86,7 @@ Recorded 2026-11-23. Explains the application/model/LoRA distinction, verified l
 
 ## Document maintenance
 
-This home is the entry point. Detailed facts belong in their owning chapter; the home summarizes them. The approved head-tracking source snapshot is on GitHub at commit <code>ea4b39c</code>. The first body and gait preview is in the local source workspace. [Private WraithRig repository](https://github.com/KennyG1990/wraithrig). Keep superseded decisions for context and update the current requirement when its decision changes.
+Historical maintenance context follows. The [engineering index](../ENGINEERING.md) and owning GitHub issues are the current recovery entry points after cutover. Detailed facts belong in their owning chapter; Notion presents a maintained summary. The approved head-tracking source snapshot is on GitHub at commit <code>ea4b39c</code>. The first body and gait preview is in the local source workspace. [Private WraithRig repository](https://github.com/KennyG1990/wraithrig). Keep superseded decisions for context and update the current requirement when its decision changes.
 
 [01 — Product Charter & Feature Requirements](https://github.com/KennyG1990/wraithrig/blob/main/docs/specification/01-product-charter.md)
 
