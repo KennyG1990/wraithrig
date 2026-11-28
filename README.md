@@ -1,5 +1,7 @@
 # WraithRig — Offline Motion Studio
 
+> **Engineering documentation:** [docs/ENGINEERING.md](docs/ENGINEERING.md) and [owning issues](https://github.com/KennyG1990/wraithrig/issues) are authoritative effective 2026-11-28T16:35:19-05:00 (America/Toronto). [Agent entry point](AGENTS.md). Notion is a maintained summary/reference; existing development and validation requirements continue.
+
 WraithRig is a Windows prototype for seeing webcam motion and tracking quality. The current Capture Preview shows the Logitech C922 feed, face landmarks, head orientation, and separate frame counts for received video, processing, valid poses, and drops. It runs the face model locally.
 
 ## Windows installer
@@ -46,7 +48,7 @@ To diagnose tracking loss, enable **Settings → Record tracking losses**, wait 
 
 WP-01 is in progress. The C922 delivered 59.98 fps at 720p and 30.00 fps at 1080p with Low Light Compensation off in separate one-minute packet samples. The head probe processed every received frame in separate live runs. Valid pose detection occurred during only part of those longer runs. Fixture tests cover a 750 ms hold on the last valid head pose, expiration, and reacquisition. Owner review of the updated hold in a live turn and sustained visible-face coverage are open.
 
-Setup 0.1.0 passed local offline layout and startup checks and predates the newest source features. Live game qualification, body and finger capture, full takes, and Blender handoff remain open. The [next milestone](docs/plans/2026-11-16-body-hands-and-walking.md) covers standing full-body tracking with fingers and gait-driven forward input in a selected game. See [BACKLOG.md](BACKLOG.md) for test boundaries and the [Notion spec](https://app.notion.com/p/4184618ed15b81a7af53ca639b6cf59b) for the full release scope.
+Setup 0.1.0 passed local offline layout and startup checks and predates the newest source features. Live game qualification, body and finger capture, full takes, and Blender handoff remain open. The [next milestone](docs/plans/2026-11-16-body-hands-and-walking.md) covers standing full-body tracking with fingers and gait-driven forward input in a selected game. See the [owning recovery issues](docs/ENGINEERING.md#authority-and-recovery) for current state, [historical test evidence](BACKLOG.md), and [product specification](docs/specification/01-product-charter.md) for the full release scope.
 
 ## Research
 

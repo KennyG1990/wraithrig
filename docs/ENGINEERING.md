@@ -1,10 +1,10 @@
 # WraithRig engineering records
 
-**Migration state: PREPARED — activation pending readback and entry-point updates.** [Coordinator](https://github.com/KennyG1990/Dev/issues/1).
+**DOCUMENTATION CUTOVER — effective 2026-11-28T16:35:19-05:00 (America/Toronto).** [Coordinator](https://github.com/KennyG1990/Dev/issues/1).
 
 ## Authority and recovery
 
-This private repository holds durable engineering specifications, research, decisions and operating instructions. Each active task has one owning GitHub issue; comments and linked commits/test records retain detailed history. Notion is the maintained human view after cutover.
+This private repository holds durable engineering specifications, research, decisions and operating instructions. Each active task has one owning GitHub issue; comments and linked commits/test records retain detailed history. Notion is the maintained human summary/reference. Current engineering records are read and written in GitHub.
 
 A checkout does not include Issues. Use GitHub tools or:
 
