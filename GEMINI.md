@@ -6,11 +6,11 @@
 
 **DOCUMENTATION CUTOVER — effective 2026-11-28T16:35:19-05:00 (America/Toronto).**
 
-Read [docs/ENGINEERING.md](docs/ENGINEERING.md) before project work. This private repository is the authoritative home for WraithRig engineering specifications, research, decisions and operating instructions. **GitHub issues are the task record:** current acceptance links, status, ownership, blockers and checkpoint. **Notion is read-only for development agents** and is maintained by the documentation-maintenance role as a published summary/reference.
+Read [docs/ENGINEERING.md](docs/ENGINEERING.md) before project work. This private repository is the authoritative home for WraithRig engineering specifications, research, decisions and operating instructions. **The owning project card holds** current acceptance links, status, ownership, blockers and checkpoint. **Notion is read-only for development agents** and is maintained by the documentation-maintenance role as a published summary/reference.
 
 ## Recover the task explicitly
 
-A checkout does not include GitHub Issues. Use the connected GitHub integration or:
+Open the assigned project draft first. For existing issue-backed tasks only, use the connected GitHub integration or these commands.
 
 ```sh
 gh issue list --repo KennyG1990/wraithrig --state open
@@ -23,7 +23,7 @@ Current recovery: [WP-01 #1](https://github.com/KennyG1990/wraithrig/issues/1), 
 
 Follow the project's detailed specifications, acceptance matrices, source allowlist and [existing shared workflow](https://github.com/KennyG1990/Dev/blob/main/docs/engineering/WORKFLOW.md). Preserve research, planning, baseline capture, reconciliation, implementation, testing, review, evidence, handoff and lessons learned wherever required. Preserve scope/cost/privacy decisions, ownership, input arming/release safety, the Play and Capture outcomes, original rig path, and release/distribution approvals.
 
-Record durable facts in their owning repository document; write current task state and recovery once in its issue. Keep objective, status, owner/next actor, branch/commit, completed work, actual verification, blockers, next action and governing evidence easy to find. Link detailed history and exact test/commit receipts rather than copying checklists. Proposed, approved, implemented, locally tested, published and live-verified remain distinct.
+Record durable facts in their owning repository document; write current task state and recovery once on its card. Keep objective, status, owner/next actor, branch/commit, completed work, actual verification, blockers, next action and governing evidence easy to find. Link detailed history and exact test/commit receipts rather than copying checklists. Proposed, approved, implemented, locally tested, published and live-verified remain distinct.
 
 Historical BACKLOG.md and SESSION-HANDOFF.md preserve evidence; their old location instructions and repository-missing claims are superseded. New human Notion input must be reconciled into GitHub with provenance. Development agents no longer maintain parallel Notion engineering logs. Instruction publication does not prove running-agent adoption.
 
