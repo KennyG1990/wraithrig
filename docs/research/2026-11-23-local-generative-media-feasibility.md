@@ -10,25 +10,24 @@
 
 ## 1. Answer and status
 
-**Yes: the project’s stated PC can run suitable local image-generation models, selected video-generation workflows, and some character/style LoRA training configurations. A custom application can use those models locally.**
+**Yes: a PC with the hardware below can run suitable local image-generation models, selected video-generation workflows, and some character/style LoRA training configurations. A custom application can use those models locally.**
 
 **Commercial character image/video apps generally do not disclose their underlying models, providers, or personalization method; whether a given app uses LoRA cannot be established from its marketing.**
 
-This is a source-backed research record of the conversation, filed at Design constraint in WraithRig. Publishing this record does not select a production model, start implementation, or add generative media to WraithRig's approved first-release requirements. No model installation, training, image/video benchmark, or new hardware test was performed for this research.
+This is a source-backed research record. Publishing this record does not select a production model, start implementation, or add generative media to WraithRig's first-release requirements. No model installation, training, image/video benchmark, or new hardware test was performed for this research.
 
 Expected result of this documentation: another agent can explain the distinction between the application and models, locate concrete local options, and evaluate a future WraithRig integration without inventing a commercial app's internals or treating minimum memory requirements as measured performance.
 
-## 2. Questions and user intent
+## 2. Questions this research answers
 
-maintainer referred to a commercial AI image-and-video generation app that creates a personal character from a few photos, and asked:
+Starting point: commercial AI image-and-video generation apps that create a personal character from a few photos.
 
-- Is this an AI model, an application, or both?
+- Is such a product an AI model, an application, or both?
 - Does it use LoRA?
-- Could equivalent software be built and run on his own computer?
+- Could equivalent software be built and run on a local computer?
 - Can the actual generation model run locally, rather than the interface merely calling a remote service?
-- Where the implementation is unknown, say so explicitly instead of inventing an explanation.
 
-The subsequent instruction was to document the discussion in the existing WraithRig Notion project and GitHub repository. Technical claims below come from the linked official model and tool documentation, not from any app's advertising.
+Where an implementation is unknown, this record says so. Technical claims below come from the linked official model and tool documentation, not from any app's advertising.
 
 ## 3. Application, model, and LoRA are different components
 
@@ -55,13 +54,13 @@ LoRA is not required for all personalization. InstantID provides a concrete exam
 | Their backend can be downloaded and run locally. | **Not established.** The local examples in this document are alternatives for the same category of task, not identified components of any app. |
 | A local alternative will match a commercial app's quality, speed, or character consistency. | **Not established.** No controlled comparison was performed. |
 
-The earlier conversational description that such an app “trains your character” repeated vendor wording. It did not verify a technical training method. Do not upgrade that wording into a confirmed LoRA architecture.
+The phrase “trains your character” is vendor wording. It does not verify a technical training method. Do not upgrade that wording into a confirmed LoRA architecture.
 
 ## 5. Hardware and concrete local feasibility
 
 ### Hardware basis
 
-maintainer previously stated an RTX 5070 and 32 GB system RAM. WraithRig's existing repository also records a historical host inventory with a Ryzen 9 5900XT, approximately 32 GiB RAM, and an RTX 5070 reporting 12,227 MiB VRAM. That is prior project evidence, **not a fresh measurement from this research session**. [Repository hardware record](https://github.com/KennyG1990/wraithrig/blob/ea4b39cf7810bbf1579dc756ee452e15900859be/BACKLOG.md)
+Assumed hardware: an RTX 5070 and 32 GB system RAM. WraithRig's existing repository also records a historical host inventory with a Ryzen 9 5900XT, approximately 32 GiB RAM, and an RTX 5070 reporting 12,227 MiB VRAM. That is prior project evidence, **not a fresh measurement from this research session**. [Repository hardware record](https://github.com/KennyG1990/wraithrig/blob/ea4b39cf7810bbf1579dc756ee452e15900859be/BACKLOG.md)
 
 NVIDIA specifies **12 GB GDDR7** for the standard desktop RTX 5070. GPU VRAM and the computer's 32 GB system RAM are separate memory pools; they cannot be treated as one equally fast 44 GB GPU allocation. [NVIDIA specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/)
 
@@ -79,7 +78,7 @@ Quantization, such as an INT8 build, represents model weights with reduced numer
 
 ### Practical limits of the evidence
 
-- No exact render time is claimed for this RTX 5070. Benchmarks on a 4070, 4090, or 5090 are not measurements of the project’s machine.
+- No exact render time is claimed for this RTX 5070. Benchmarks on a 4070, 4090, or 5090 are not measurements of this hardware.
 - The 8 GB Wan statement is a GPU-memory claim. The guide does not establish that every resolution, clip length, or concurrent workload will fit within 32 GB system RAM.
 - Local feasibility does not establish feature parity with a commercial app, reliable long-form video production, automatic synchronized audio, or perfect identity retention.
 - The FLUX.2 4B training requirement does not apply to every model. The same guide lists approximately 22 GB VRAM and 64 GB RAM for its 9B training configuration.
@@ -135,7 +134,7 @@ Expected evaluation output, if requested later: a reproducible workflow, saved e
 
 ## 9. Sources and provenance
 
-External sources were checked during the discussion on **2026-11-23, America/Toronto**. These are upstream capability statements, not benchmarks performed on the test machine.
+External sources were checked on **2026-11-23, America/Toronto**. These are upstream capability statements, not benchmarks performed on this hardware.
 
 | Source | Supports |
 | --- | --- |
@@ -152,10 +151,10 @@ External sources were checked during the discussion on **2026-11-23, America/Tor
 
 ## 10. Record of this publication
 
-- Captures the user's questions, the researched explanation, and the instruction to file it in WraithRig.
+- Records the questions and the researched explanation.
 - Separates confirmed upstream facts, unknown commercial-app internals, proposed integration ideas, and future validation.
 - Publishes matching research in the WraithRig Notion project and GitHub documentation, with navigation links.
-- Does not install models, train adapters, modify application behavior, or claim an approved scope change.
+- Does not install models, train adapters, modify application behavior, or change the approved scope.
 
 ## Follow-up source reconciliation — 2026-11-28
 

@@ -17,7 +17,7 @@ The timer now measures time since the last validated pose. Fresh estimates are s
 - A full mask stopped estimating immediately, then expired the reference after two seconds without a supported pose. Exposing the same partial view after expiry still required reacquisition. A new genuine detection resumed tracking with a new reference.
 - The native Windows Qt preview showed **Partial tracking** and live coverage with the original full detection 14.1 seconds old, then returned to **Face tracked** and **Full mesh** when the full detection resumed. The trial pose resolver continued to report lost for the aged full observation. No camera or game inputs were used.
 
-Owner check: Reopen **Open Capture Preview.cmd**, click **Start tracking**, rotate slowly to the edge and hold the angle for more than five seconds with one side visible. Move slightly while watching **Points tracked** and the head indicator. Enable **Record tracking losses** before the test if the pose still cuts out, so we can distinguish timeouts from geometry rejection.
+Live check: Reopen **Open Capture Preview.cmd**, click **Start tracking**, rotate slowly to the edge and hold the angle for more than five seconds with one side visible. Move slightly while watching **Points tracked** and the head indicator. Enable **Record tracking losses** before the test if the pose still cuts out, so we can distinguish timeouts from geometry rejection.
 
 Suggested commit title: Keep partial head tracking active while a pose is supported.
 

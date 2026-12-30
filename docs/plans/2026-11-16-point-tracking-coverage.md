@@ -17,7 +17,7 @@ Added the coverage row and per-point overlay. Below the pose threshold the track
 - Compared the previous decision branches with the new tracker on 96 controlled motion and occlusion frames. Decisions agreed on all 96 and all 48 accepted matrices matched. Median/p95 fallback times were 1.33/2.13 ms.
 - The prior C922 session was absent from the source diagnostics folder. No actual webcam or game was opened in this task.
 
-Owner check: Reopen the source launcher, click **Start tracking**, and switch to **Camera preview** with **Landmarks** checked. Turn slowly and watch for green dots, red rings and **Points tracked**. Enable **Record tracking losses** before starting to record point states for review.
+Live check: Reopen the source launcher, click **Start tracking**, and switch to **Camera preview** with **Landmarks** checked. Turn slowly and watch for green dots, red rings and **Points tracked**. Enable **Record tracking losses** before starting to record point states for review.
 
 Suggested commit title: Show and log per-point face tracking coverage.
 

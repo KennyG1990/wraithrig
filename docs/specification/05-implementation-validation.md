@@ -26,7 +26,7 @@ The canonical requirements are in [01 — Product Charter & Feature Requirements
 | 1 — Prove both paths | Build the shared frame and motion contracts after Phase 0. Connect a minimal game output and a minimal recorded character performance. | A real head-controlled game demonstration and a short saved take that drives head/facial movement on a reference character. This is a narrow technical proof, not the completed release. |
 | 2 — Make capture dependable | Add all R1 tracking channels, framing profiles, recording state, playback, data integrity, and recovery on the Phase 1 contracts. | Timestamped face/hand/body recordings, honest missing-data states, repeatable playback, verified interrupted-take recovery, and separated Play/Capture transforms. |
 | 3 — Complete animation delivery | Implement rig mapping, reconstruction, reversible cleanup, and export using verified takes. | A complete reference performance reopened in the pinned Blender version, with skeletal motion, finger articulation, facial curves, correct timing, and documented limitations. |
-| 4 — Qualify the release | Package the tested stack and run actual hardware, game, animation, offline, and usability checks. | An installable offline build, evidence for every R1 requirement, passed profile-specific Capture performance gates, named compatibility entries, known issues, user guide, and an owner review of both workflows. |
+| 4 — Qualify the release | Package the tested stack and run actual hardware, game, animation, offline, and usability checks. | An installable offline build, evidence for every R1 requirement, passed profile-specific Capture performance gates, named compatibility entries, known issues, user guide, and a hands-on review of both workflows. |
 
 Parallel development may begin on independent interfaces and fixtures after their contracts are fixed. Do not let parallel work silently create incompatible timestamp, coordinate, or rig conventions.
 
@@ -42,7 +42,7 @@ Parallel development may begin on independent interfaces and fixtures after thei
 
 Both live probe runs reported zero application drops. After Low Light Compensation was left off, a follow-up 720p60 run processed 600/600 frames, including 538 consecutive valid poses after acquisition. Capture timing, model throughput, and tracking coverage are separate measures. The longer runs lacked controlled full-face visibility.
 
-The original preview was confirmed by the owner at 15 fps. Local Windows fixtures later verified preview start/stop, camera settings help, tracking with the preview hidden, and hold/reacquisition. The updated source tries the Windows-advertised camera format when DirectShow rejects a fixed MJPEG mode. On the C922 that fallback delivered approximately 29.6 fps with zero queue drops. The earlier packet measurements above still describe their historical configuration. Keep Low Light Compensation off as requested.
+The original preview was confirmed live at 15 fps. Local Windows fixtures later verified preview start/stop, camera settings help, tracking with the preview hidden, and hold/reacquisition. The updated source tries the Windows-advertised camera format when DirectShow rejects a fixed MJPEG mode. On the C922 that fallback delivered approximately 29.6 fps with zero queue drops. The earlier packet measurements above still describe their historical configuration. Keep Low Light Compensation off.
 
 ### Preview progress · 2026-11-16
 
@@ -50,7 +50,7 @@ The original preview was confirmed by the owner at 15 fps. Local Windows fixture
 | --- | --- | --- |
 | Tracking controls | Preview-independent start/stop, settings and camera links, editable persistent yaw response curves, recenter, rotating head indicator with relative distance. Windows Qt and model fixtures passed. | Live distance and controlled edge-of-range review. |
 | Face continuity | 750 ms display hold, live point percentage, green matches and red last-confirmed points. Partial pose uses the visible points; the old two-second cutout was removed when matching points continue to support a pose. Earlier replay produced 134 estimates on 241 raw misses. Revised lifetime passed 14.1 seconds of moving partial occlusion in a fixture. | Webcam repeat of the one-sided turn, pose continuity on model reacquisition. |
-| Loss recording | Opt-in local PNG and JSON per evaluated miss, with a last-good reference. An owner-run C922 session verified 241 frames in six episodes and zero queue drops. Subsequent fixture verified point IDs, per-point rejection states, and replay in the preview. | Owner recording with the newest point schema for live diagnosis. |
+| Loss recording | Opt-in local PNG and JSON per evaluated miss, with a last-good reference. A live C922 session verified 241 frames in six episodes and zero queue drops. Subsequent fixture verified point IDs, per-point rejection states, and replay in the preview. | A live recording with the newest point schema for live diagnosis. |
 | Forza Horizon 6 head look | Opt-in F8 yaw-only Free Look for the verified local Steam title. Local tests covered toggling, pause on held face, focus/expiry release, and pipe-close release. | Real cockpit motion and controller coexistence. Native opentrack qualification remains open. |
 | Windows preview installer | Local x64 0.1.0 setup bundled Python, Qt, model and FFmpeg. Isolated install layout, packaged smoke and uninstall checks passed. It predates later camera fallback, distance and partial-tracking improvements. | Rebuild and check the latest source if a new installer is needed. Full license review and clean-machine qualification remain open. |
 
@@ -81,7 +81,7 @@ The first executable milestone combines small slices of WP-02/03/04 with WP-05/0
 
 Qt and model fixtures passed. The static body fixture produced all 33 visible joints. A separate hand close-up produced 21 landmarks. In two paced fixture runs the worker processed 70 frames at 29.88 fps and 125 at 59.50 fps with zero queue drops. Four timed synthetic tests covered step onset, stop, standstill, weight shift, squat, single steps, missing feet, torso rotation and hand association. Actual room framing, finger detail from a full-body distance, live walking and game input remain unverified.
 
-The approved first commit was published to the private repository as <code>ea4b39c</code>. This first body slice was developed locally after that snapshot. [Private WraithRig repository](https://github.com/KennyG1990/wraithrig).
+The first commit was published to the private repository as <code>ea4b39c</code>. This first body slice was developed locally after that snapshot. [Private WraithRig repository](https://github.com/KennyG1990/wraithrig).
 
 1. <b>Qualify the standing view.</b> Check whether the C922 sees head, both hands and feet through the test movements. Compare delivered and processed FPS, per-channel distinct estimates, visibility gaps, and frame-to-result time. Leave the existing desk head-tracking profile available.
 2. <b>Preview body and hands.</b> Reuse the capture worker and its source timestamps. Start with the separate pose and hand tasks. The staged MediaPipe 0.10.32 Python runtime exposes both classes. Qualify the actual model assets and timings before keeping the choice. Draw an optional skeleton with shoulder and pelvis orientation, confidence per region, and anatomical left/right hands attached to the corresponding wrist. Test turns, knee bends, stepping, crossed hands, finger articulation and occlusion. Full-body framing may reduce hand detail. [Pose Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker) · [Hand Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker)
@@ -95,8 +95,8 @@ Estimated hip-relative joint positions can describe motion and gait, but do not 
 | Requirement group | Main packages | Evidence required |
 | --- | --- | --- |
 | SYS-01–SYS-08 | WP-01/02/03/06/11/12 | Offline install/run, camera negotiation, independent states, bounded scheduling, profile persistence, portable readable records, versioned diagnostics. |
-| PLY-01–PLY-08 | WP-04/12 | Axis and calibration checks, filtering/mapping ownership, tracking-loss behavior, hotkeys, named game session, comparison with the owner's existing setup. |
-| PLY-09 | WP-05/04/12 | Labeled gait replay, false-start and start/stop timings, focus and input-release checks, and an owner-run session in one named game. |
+| PLY-01–PLY-08 | WP-04/12 | Axis and calibration checks, filtering/mapping ownership, tracking-loss behavior, hotkeys, named game session, comparison with the existing tracker setup. |
+| PLY-09 | WP-05/04/12 | Labeled gait replay, false-start and start/stop timings, focus and input-release checks, and a live session in one named game. |
 | CAP-01–CAP-09 | WP-05/06/07/12 | Shared timing/provenance, full-channel takes where visible, review and trimming, opt-in video, gaps, crash recovery, portable take reopening. |
 | CAP-10 | Deferred R2 | Rerunning vision inference from reference video is not an R1 completion requirement. R1 video may be retained for that later capability. |
 | ANI-01–ANI-10 | WP-08/09/10/12 | Reference rig, calibration, face/finger mapping, reversible processing, explicit root behavior, Blender import, reopened output, saved mappings. |
@@ -156,13 +156,13 @@ Inspect hand identity, wrist orientation, bone-length stability, abrupt joint fl
 
 Install the complete offline bundle on a clean qualified machine. Disconnect external networking while allowing the documented loopback bridge, then launch WraithRig, track, verify bridge output, record, reopen, retarget, and export. The offline requirement applies to WraithRig, its models, and its bridge; it does not require a third-party game to offer an offline mode. For an online-only target game, run the real-game test with outbound internet access blocked for WraithRig and its bridge while allowing the game's own required connections. Verify that local tracking remains independent of those connections. A missing asset must produce an actionable error rather than an undisclosed network dependency.
 
-Observe the owner or another unfamiliar tester following the guide through both workflows. Record confusing states and failed steps. A developer demonstrating their own app is insufficient usability evidence.
+Observe an unfamiliar tester following the guide through both workflows. Record confusing states and failed steps. A developer demonstrating their own app is insufficient usability evidence.
 
 ## 7. Baseline comparison
 
-Use the owner's existing TrackIR/Tobii setup and, where useful, an existing webcam tracker as practical baselines. Record the actual device, game, settings, lighting, motion sequence, and sensitivity curves. Compare responsiveness, jitter, usable motion range, recovery, setup effort, and owner preference separately.
+Use an existing TrackIR/Tobii setup and, where useful, an existing webcam tracker as practical baselines. Record the actual device, game, settings, lighting, motion sequence, and sensitivity curves. Compare responsiveness, jitter, usable motion range, recovery, setup effort, and user preference separately.
 
-The initial goal is a useful, controllable system for this owner. “Better than every commercial tracker” is not a justified release claim. A worse result in a particular test must remain visible in the report.
+The initial goal is a useful, controllable system on the target setup. “Better than every commercial tracker” is not a justified release claim. A worse result in a particular test must remain visible in the report.
 
 Existing local webcam-to-opentrack projects establish that the general integration pattern is practical; they do not establish WraithRig's eventual quality. See [AITrack](https://github.com/AIRLegend/aitrack) and [opentrack](https://github.com/opentrack/opentrack).
 
@@ -187,7 +187,7 @@ Implement one bounded change against the agreed contracts. Preserve user work. K
 
 For each package, report what changed, the requirement it satisfies, what was actually tested, what remains unverified, and any material limitation. Record incompatibilities instead of hiding them behind a generic success indicator.
 
-Routine reversible implementation choices may proceed within these requirements. Changes that alter the two-workflow intent, add cloud processing, introduce ongoing costs, or materially change compatibility or privacy must be documented and resolved with the owner. This is a scope boundary, not a requirement to ask for permission for every engineering step.
+Routine reversible implementation choices may proceed within these requirements. Changes that alter the two-workflow intent, add cloud processing, introduce ongoing costs, or materially change compatibility or privacy must be documented and recorded as a product decision. This is a scope boundary; routine engineering steps fall inside it.
 
 ## 10. R1 release checklist
 
@@ -201,12 +201,12 @@ Routine reversible implementation choices may proceed within these requirements.
 - [ ] Tracking loss, ambiguous performer association, and interrupted takes behave as documented.
 - [ ] No known silent data loss, unsafe file handling, or misleading measurement state remains unresolved.
 - [ ] Help, known issues, dependency notices, diagnostics, and recovery instructions match the build.
-- [ ] Owner feedback on control feel and animation usefulness is recorded.
+- [ ] Live-use feedback on control feel and animation usefulness is recorded.
 
 ## Related evaluation — WR-AI-POC-01
 
 [WR-AI-POC-01 — Recorded Performance to Local Character Video: Agent Handoff](https://github.com/KennyG1990/wraithrig/blob/main/docs/plans/WR-AI-POC-01.md)
 
-Prepared 2026-11-23 at the user's request. This execution pack specifies a reusable ten-second take, honest timing and replay, an 81-frame local motion-transfer trial, and separate recording/inference/fidelity/integration acceptance gates. It includes exact model/workflow assets, fixtures, edge cases, bounded failure decisions, and an evidence template. It reuses the existing Capture/data contracts and requires reconciliation of newer local body/hand work before implementation.
+Prepared 2026-11-23. This execution pack specifies a reusable ten-second take, honest timing and replay, an 81-frame local motion-transfer trial, and separate recording/inference/fidelity/integration acceptance gates. It includes exact model/workflow assets, fixtures, edge cases, bounded failure decisions, and an evidence template. It reuses the existing Capture/data contracts and requires reconciliation of newer local body/hand work before implementation.
 
 <b>Status: documentation ready; implementation and target-PC tests not run.</b> This evaluation does not complete WP-03/WP-06/WP-07, replace the rig/Blender path, or alter the full-release checklist above.

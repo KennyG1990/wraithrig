@@ -4,7 +4,7 @@
 
 [WraithRig — Offline Motion Studio](https://github.com/KennyG1990/wraithrig/blob/main/docs/specification/PROJECT-CHARTER-SOURCE.md)
 
-<b>Status:</b> Specification v0.1 · proposed implementation design, except requirements explicitly identified as user intent. <b>Prepared:</b> 2026-11-14. Initial camera and head preview evidence is tracked in [05 — Implementation Plan & Validation](https://github.com/KennyG1990/wraithrig/blob/main/docs/specification/05-implementation-validation.md). The requirement statuses still follow their release acceptance criteria.
+<b>Status:</b> Specification v0.1 · proposed implementation design, except requirements explicitly identified as confirmed intent. <b>Prepared:</b> 2026-11-14. Initial camera and head preview evidence is tracked in [05 — Implementation Plan & Validation](https://github.com/KennyG1990/wraithrig/blob/main/docs/specification/05-implementation-validation.md). The requirement statuses still follow their release acceptance criteria.
 
 
 ## 1. Purpose and plain-language explanation
@@ -13,13 +13,13 @@ WraithRig is an offline motion studio for a PC gamer who also creates character 
 
 A rig is the character's skeleton and facial controls. WraithRig captures the performance; it does not need to generate the character, model its clothing, or replace the animation software used to finish a scene.
 
-<b>Example:</b> maintainer sits at the desk and turns his head to look around a cockpit. Later he records a character delivering dialogue, blinking, gesturing, and moving its body. Both workflows use the same application, with processing appropriate to their different purposes.
+<b>Example:</b> A player sits at the desk and turns their head to look around a cockpit. Later they record a character delivering dialogue, blinking, gesturing, and moving its body. Both workflows use the same application, with processing appropriate to their different purposes.
 
-The opportunity is control over calibration, responsiveness, capture, and export in one understandable workflow. Better results than the project’s current equipment are an objective to measure, not an assumed property of AI-written code.
+The opportunity is control over calibration, responsiveness, capture, and export in one understandable workflow. Better results than existing trackers are an objective to measure, not an assumed property of AI-written code.
 
 ## 2. Confirmed intent and scope authority
 
-These statements come from the user's brief and clarification in this conversation:
+These statements define the product:
 
 | Intent ID | Confirmed intent |
 | --- | --- |
@@ -28,7 +28,7 @@ These statements come from the user's brief and clarification in this conversati
 | INT-03 | Capture head, face, eyelids, lips, hands, fingers, and whole-body movement for animation and video. |
 | INT-04 | Do not prioritize precise screen-gaze estimation. Eyelid and facial motion still matter. |
 | INT-05 | Retain the useful visible feedback demonstrated by the webcam landmark display. |
-| INT-06 | Document the project comprehensively for a nontechnical owner, future collaborators, and AI coding agents. |
+| INT-06 | Document the project comprehensively for nontechnical readers, future collaborators, and AI coding agents. |
 | INT-07 | Keep the implementation aligned with both gameplay and animation, rather than completing only one purpose. |
 | INT-08 | Estimate upper and lower body motion and individual fingers. Use detected walking to move the player's character forward in a supported game. |
 
@@ -134,8 +134,8 @@ A virtual webcam, voice synthesis, generative animation, or online collaboration
 
 ## 8. Product acceptance
 
-The owner's central question is: <b>Can I use my movement naturally in a game, then turn a performance into usable character animation without fighting the software?</b>
+The central question is: <b>Can a player use their movement naturally in a game, then turn a performance into usable character animation without fighting the software?</b>
 
-The delivery chapter supplies measurable tests. Passing those tests is necessary, but the owner's feedback about control feel and workflow clarity remains part of acceptance. Preferences do not replace timing, data-integrity, and export evidence.
+The delivery chapter supplies measurable tests. Passing those tests is necessary, but live-use feedback about control feel and workflow clarity remains part of acceptance. Preferences do not replace timing, data-integrity, and export evidence.
 
 The first camera and head throughput measurements are recorded in [05 — Implementation Plan & Validation](https://github.com/KennyG1990/wraithrig/blob/main/docs/specification/05-implementation-validation.md). The performance targets still apply to the qualified release configuration.

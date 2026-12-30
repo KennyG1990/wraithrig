@@ -19,7 +19,7 @@ The standing preview tracks the shoulders, torso, hips and upper-body rotation; 
 | --- | --- | --- |
 | C922 throughput and Windows-format fallback | Historical 59.98 fps at 720p and 30.00 at 1080p with compensation off. Later fallback reached about 29.6 fps on the C922 with zero drops. | Sustained coverage for a standing subject. |
 | Head panel and yaw profile | Source UI starts with video hidden, supports adjustable/saved curves, recenter, illustrated orientation and relative distance. Native fixtures passed. | Live distance and control feel. |
-| Partial face and loss capture | Owner-run recorder saved 241 frames across six episodes. Earlier fallback replay returned 134 estimates. The current support-based continuation passed 14.1 seconds of fixture occlusion. The app shows per-point state and saves it when recording is enabled. | Live sustained one-sided turn on the current build and latest diagnostic schema. |
+| Partial face and loss capture | A live recorder run saved 241 frames across six episodes. Earlier fallback replay returned 134 estimates. The current support-based continuation passed 14.1 seconds of fixture occlusion. The app shows per-point state and saves it when recording is enabled. | Live sustained one-sided turn on the current build and latest diagnostic schema. |
 | F8 Forza Free Look | Local yaw helper fixtures passed stop, hold, focus and pipe-close behavior. | Live cockpit and controller coexistence. |
 | Windows 0.1.0 installer | Bundled preview layout, executable smoke and uninstall passed in isolation. | Latest source rebuild and distribution review. |
 | Blender | 5.0.1 available. | Reference rig, full recording and export/reopen test. |

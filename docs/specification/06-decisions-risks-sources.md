@@ -21,18 +21,18 @@ The word “proposed” means a practical starting choice that can change with e
 
 | ID | Decision | Standing and reason | Revisit when |
 | --- | --- | --- | --- |
-| D-01 | Core tracking, recording, processing, and export run locally without an online service. | Confirmed intent. Package the required assets for offline operation. | Only if the owner changes the project intent. |
+| D-01 | Core tracking, recording, processing, and export run locally without an online service. | Confirmed intent. Package the required assets for offline operation. | Only if the project intent changes. |
 | D-02 | Play and Capture are both central outcomes. | Confirmed intent. R1 must complete both workflows. | Scope changes must preserve or explicitly revise this intent. |
 | D-03 | Precise screen-gaze tracking is outside R1. | Confirmed priority. Blinks and eyelid movement remain part of facial capture. | A separate gaze use case is requested. |
-| D-04 | Windows x64 is the first proposed platform. | Engineering default based on the game-integration use case; the owner's OS is unconfirmed. | Qualification establishes the actual machine. |
+| D-04 | Windows x64 is the first proposed platform. | Engineering default based on the game-integration use case; the target OS is unconfirmed. | Qualification establishes the actual machine. |
 | D-05 | Start with a native Python/PySide6 application and version-pinned local vision models. | Proposed implementation; prioritize an inspectable, reproducible first build. | Packaging, performance, API support, or licensing evidence favors another stack. |
 | D-06 | Use upstream models and libraries, with an original product implementation. | Proposed approach. The X-Ray Mirror reference inspires the visible tracking experience; it is not a license to copy unspecified assets or code. | A verified reusable component materially helps and its conditions are understood. |
 | D-07 | Use opentrack as the first game bridge where the chosen game's support permits it. | Proposed integration. Qualify one game and exact configuration before expanding. | The target game requires another documented path. |
-| D-08 | Use a reference humanoid and Blender handoff for the first animation path. | Proposed reference pipeline. Preserve facial and finger channels through the transfer. | The owner identifies a different first tool or rig. |
+| D-08 | Use a reference humanoid and Blender handoff for the first animation path. | Proposed reference pipeline. Preserve facial and finger channels through the transfer. | A different first tool or rig is identified. |
 | D-09 | R1 targets one performer and one camera. | Proposed release boundary. Full-body, hands, and face remain supported subject to visibility and image detail. | Measured limitations justify a multi-camera extension. |
 | D-10 | Preserve original motion estimates; processing creates versioned derivatives. | Proposed data-integrity rule. Video is optional and off until explicitly enabled. | Storage format evolves without sacrificing provenance or user control. |
 | D-11 | In-place animation is the R1 root-motion default. | Proposed accuracy boundary. Hip-relative model output does not establish measured room travel. | A separately validated reconstruction/calibration method supports more. |
-| D-12 | No automatic claim of superiority over TrackIR, Tobii, or other software. | Evidence rule. The owner's dissatisfaction motivates the work; it does not prove a new tracker is better. | Comparable measurements and practical use establish specific improvements. |
+| D-12 | No automatic claim of superiority over TrackIR, Tobii, or other software. | Evidence rule. Dissatisfaction with existing trackers motivates the work; it does not prove a new tracker is better. | Comparable measurements and practical use establish specific improvements. |
 | D-13 | WraithRig — Offline Motion Studio is the working name. | Chosen for this specification. Naming and trademark clearance have not been established. | Branding or distribution warrants a separate naming decision. |
 
 ## 3. Open questions and defaults
@@ -44,7 +44,7 @@ These questions do not block this documentation. Resolve the relevant ones durin
 | Q-01 | What OS, CPU, GPU, RAM, and free storage will run it? | Windows x64 proposed; no assumed GPU acceleration. | Determines runtime, packaging, resource budget, and available inference backends. |
 | Q-02 | What webcam and actual capture formats are available? | Start with the existing webcam; measure delivered resolution and rate. | Sensor quality, buffering, field of view, and exposure affect tracking and latency. |
 | Q-03 | Forza Horizon 6 is the head-look trial. Which game should receive walking input first? | Qualify the walking adapter against one named game. | Head look and locomotion use different inputs and require separate live tests. |
-| Q-04 | What specifically feels wrong with the current trackers? | Measure jitter, delay, drift, range, recovery, and setup effort separately. | Defines which improvements matter most to the owner. |
+| Q-04 | What specifically feels wrong with the current trackers? | Measure jitter, delay, drift, range, recovery, and setup effort separately. | Defines which improvements matter most in use. |
 | Q-05 | Which animation tool and character rig should be the first target? | A licensed reference humanoid and a pinned Blender version. | Determines skeleton conventions, facial controls, importer, and export expectations. |
 | Q-06 | Is standing full-body framing practical in the available room? | Separate desk, upper-body, and standing profiles. | Affects visibility and detail; one distant webcam may not resolve fine finger/face motion. |
 | Q-07 | Are reference videos wanted, and where should takes live? | Motion estimates saved; video requires an explicit choice. | Affects storage, privacy, review, and later model reprocessing. |
@@ -73,7 +73,7 @@ No hardware purchase, paid service, or external account is assumed by this speci
 | Scope expands before either workflow works | A broad demo never becomes a useful product. | Two narrow vertical proofs early; first-release boundaries; explicit deferred features. |
 | Documentation or APIs drift | AI agents implement stale assumptions. | Pin versions, record decision changes, link tests, and update the requirement and guide when behavior changes. |
 
-The project owner resolves intent and priority. The implementer documents technical evidence. No person or team has been assigned implementation work by this document.
+Intent and priority are product decisions. The implementer documents technical evidence. No person or team has been assigned implementation work by this document.
 
 ## 5. Questions people are likely to ask
 
@@ -91,7 +91,7 @@ Existing models expose those kinds of measurements. The planned product combines
 
 ### Do all those dots make it more accurate than TrackIR or Tobii?
 
-No. Dots are model outputs. Their number does not establish physical accuracy, latency, or robustness. A useful comparison requires a defined task and measurements on the owner's setup.
+No. Dots are model outputs. Their number does not establish physical accuracy, latency, or robustness. A useful comparison requires a defined task and measurements on the target setup.
 
 ### Does it need to know where my eyes are looking?
 
@@ -103,7 +103,7 @@ That is a core requirement. The complete installation must include required runt
 
 ### Does it require TrackIR, Tobii, a suit, or markers?
 
-The first implementation is designed around an ordinary webcam. It does not require those existing trackers or a capture suit. Whether the owner's particular webcam is sufficient for each framing profile must be measured.
+The first implementation is designed around an ordinary webcam. It does not require those existing trackers or a capture suit. Whether a particular webcam is sufficient for each framing profile must be measured.
 
 ### Can one camera capture a whole performance perfectly?
 
@@ -190,7 +190,7 @@ Sources checked for this specification on 2026-11-14. These describe upstream ca
 
 ## 2026-11-16 · Added intent
 
-The proposed extension tracks full-body pose and fingers. Walking in place would drive forward movement in games. The first test case is walking in place under a standing framing profile. The initial adapter proof uses a local test sink; game compatibility is verified per title. Keep webcam loss frames private and record only opt-in diagnostics locally.
+Planned: extend head tracking to full-body pose and fingers, with real gait producing forward movement in games. The first test case is walking in place under a standing framing profile. The initial adapter proof uses a local test sink; game compatibility is verified per title. Keep webcam loss frames private and record only opt-in diagnostics locally.
 
 ## 8. Documentation ownership and change control
 
@@ -198,6 +198,6 @@ The project home is the entry point. Product requirements own scope. The UX chap
 
 When a decision changes, update its standing and reason, the affected requirements, and the relevant tests/guide. Keep the previous rationale as history rather than leaving contradictory current instructions in two chapters. The eventual repository owns executable code and reproducible test artifacts; link its version and evidence from these pages.
 
-Use <b>proposed → implemented → tested → released</b> deliberately. A merged change is not automatically tested on the owner's hardware. A passing fixture is not automatically a supported game or rig. Do not mark the whole project complete after finishing only Play or only Capture.
+Use <b>proposed → implemented → tested → released</b> deliberately. A merged change is not automatically tested on the target hardware. A passing fixture is not automatically a supported game or rig. Do not mark the whole project complete after finishing only Play or only Capture.
 
 <b>Change log — v0.1, </b><b>2026-11-14</b><b>:</b> Created the project charter, user workflows, requirement register, architecture, animation pipeline, implementation plan, validation policy, decisions, risks, FAQ, glossary, and source register. No software implementation or release occurred as part of this documentation work.

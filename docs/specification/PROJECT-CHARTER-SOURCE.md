@@ -6,7 +6,7 @@ WraithRig turns webcam movement into two useful outputs: responsive head control
 
 
 
-<b>Stage:</b> Specification v0.1 · head preview in qualification · full-body and walking milestone specified.<br /><b>Prepared:</b> 2026-11-14 · America/Toronto.<br /><b>Product owner:</b> maintainer. <b>Name:</b> WraithRig — Offline Motion Studio; a working project name chosen for this brief.
+<b>Stage:</b> Specification v0.1 · head preview in qualification · full-body and walking milestone specified.<br /><b>Prepared:</b> 2026-11-14 · America/Toronto.<br /><b>Name:</b> WraithRig — Offline Motion Studio; a working project name chosen for this brief.
 
 ## Start here
 
@@ -52,7 +52,7 @@ An earlier head-only build is a milestone, not the finished project. Full-body c
 
 ## Confirmed intent versus proposed design
 
-<b>Confirmed by the user:</b> the two purposes above; ordinary webcam input; offline desktop operation; interest in detailed facial, finger, and whole-body movement; no need to prioritize precise gaze; documentation detailed enough for AI implementation and future reference.
+<b>Confirmed:</b> the two purposes above; ordinary webcam input; offline desktop operation; interest in detailed facial, finger, and whole-body movement; no need to prioritize precise gaze; documentation detailed enough for AI implementation and future reference.
 
 <b>Proposed engineering defaults:</b> Windows x64 first; a native desktop interface; existing local tracking models; opentrack as the first game adapter; Blender and one reference humanoid rig as the first animation destination. These choices can be revised with evidence without changing the purpose.
 
@@ -86,7 +86,7 @@ Recorded 2026-11-23. Explains the application/model/LoRA distinction, verified l
 
 ## Document maintenance
 
-Historical maintenance context follows. The [engineering index](../ENGINEERING.md) and owning GitHub issues are the current recovery entry points after cutover. Detailed facts belong in their owning chapter; Notion presents a maintained summary. The approved head-tracking source snapshot is on GitHub at commit <code>ea4b39c</code>. The first body and gait preview is in the local source workspace. [Private WraithRig repository](https://github.com/KennyG1990/wraithrig). Keep superseded decisions for context and update the current requirement when its decision changes.
+Historical maintenance context follows. The [engineering index](../ENGINEERING.md) and owning GitHub issues are the current recovery entry points after cutover. Detailed facts belong in their owning chapter; Notion presents a maintained summary. The head-tracking source snapshot is on GitHub at commit <code>ea4b39c</code>. The first body and gait preview is in the local source workspace. [Private WraithRig repository](https://github.com/KennyG1990/wraithrig). Keep superseded decisions for context and update the current requirement when its decision changes.
 
 [01 — Product Charter & Feature Requirements](https://github.com/KennyG1990/wraithrig/blob/main/docs/specification/01-product-charter.md)
 

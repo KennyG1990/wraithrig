@@ -8,15 +8,15 @@ Change the source renderer and preview state in `capture_preview.py`. The distan
 
 Baseline search covered the source pose, renderer, status panel, and Forza sender, plus the local docs and project vault index. The workspace has no Git checkout or project capability map. The existing sender uses yaw only. No capability-map delta. The only executable rollback is restoring the changed source file. No live camera, game, installer, or persistent setting mutation is needed.
 
-Acceptance requires a syntax check, a native Qt fixture for closer/farther/centered/held/lost/unusable depth, a fresh camera reference and recenter check, visual inspection in the actual source window, and a scaled-image replay with the actual model. The owner checks real leaning motion after reopening. Store rendered evidence under `.tmp/camera-fps`.
+Acceptance requires a syntax check, a native Qt fixture for closer/farther/centered/held/lost/unusable depth, a fresh camera reference and recenter check, visual inspection in the actual source window, and a scaled-image replay with the actual model. Check real leaning motion after reopening. Store rendered evidence under `.tmp/camera-fps`.
 
 ## Close
 
 The source app now reads camera-space depth from the existing pose, displays the signed change in distance as a percentage, and sizes the illustrated head within its ring. A brief loss keeps the last distance and scale. An expired pose clears the readout and restores neutral scale. **Center preview** resets depth and yaw. Sample viewing never establishes a camera baseline.
 
-AST parsing passed. The native Windows Qt window rendered the [five preview states](../../.tmp/camera-fps/distance-preview-check.png) at its minimum size. A fixture through the normal refresh path verified centering, closer and farther movement, pose hold and expiry, zero and behind-camera depth rejection, recentering, stop reset and sample isolation. The real MediaPipe detector returned monotonically decreasing depth magnitudes of 81.8, 65.4 and 55.3 on the public fixture at 80%, 100% and 120% image scale. These values establish the direction of the estimate on the fixture. The user has yet to verify live movement.
+AST parsing passed. The native Windows Qt window rendered the [five preview states](../../.tmp/camera-fps/distance-preview-check.png) at its minimum size. A fixture through the normal refresh path verified centering, closer and farther movement, pose hold and expiry, zero and behind-camera depth rejection, recentering, stop reset and sample isolation. The real MediaPipe detector returned monotonically decreasing depth magnitudes of 81.8, 65.4 and 55.3 on the public fixture at 80%, 100% and 120% image scale. These values establish the direction of the estimate on the fixture. Live movement is not yet verified.
 
-Owner check: Reopen **Open Capture Preview.cmd**, click **Start tracking**, sit normally until **Face tracked**, and click **Center preview**. Lean toward the camera and then back while watching **Camera distance** and the face graphic.
+Live check: Reopen **Open Capture Preview.cmd**, click **Start tracking**, sit normally until **Face tracked**, and click **Center preview**. Lean toward the camera and then back while watching **Camera distance** and the face graphic.
 
 Suggested commit title: Show relative camera distance in the tracking preview.
 

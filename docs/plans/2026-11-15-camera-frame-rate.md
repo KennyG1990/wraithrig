@@ -1,6 +1,6 @@
 # C922 frame rate qualification
 
-**Status** PARTIAL. Full camera delivery and processing every received frame were verified for both modes during the approved temporary test. A controlled visible-face run remains open. Low Light Compensation was restored and read back on.
+**Status** PARTIAL. Full camera delivery and processing every received frame were verified for both modes during a temporary test. A controlled visible-face run remains open. Low Light Compensation was restored and read back on.
 
 **Goal** Recover the nominal 1080p30 and 720p60 MJPEG delivery of the connected C922. Test whether the initial Play head tracker can process every delivered frame while the user remains in view.
 
@@ -10,7 +10,7 @@ Use the existing named-device FFmpeg DirectShow probe and start from the 15.00 /
 
 Use video only, with the output discarded. Verify both modes for 60 seconds each after warmup. Report negotiated rate, packet count, observed duration, effective rate, and timestamp gaps. Target nominal delivery within 1% to account for Windows timing and sample boundaries. Flag unusually long gaps or missing packets separately instead of treating the mean as proof of zero loss.
 
-If a standing device setting needs to change, get the current value and describe the exact reversible change to maintainer before applying it. The fallback is its recorded original value. Avoid driver replacement unless evidence points to the driver.
+If a standing device setting needs to change, get the current value and record the exact reversible change before applying it. The fallback is its recorded original value. Avoid driver replacement unless evidence points to the driver.
 
 ## 2. Check the initial tracker
 

@@ -43,7 +43,7 @@ The [original project charter/hub source](specification/PROJECT-CHARTER-SOURCE.m
 
 Read the [preserved shared workflow and original source snapshots](https://github.com/KennyG1990/Dev/blob/main/docs/engineering/WORKFLOW.md). Project specifications and existing local ownership/gates retain their scope; only recording destinations change.
 
-Keep the existing requirement IDs, proposed thresholds, acceptance matrices, owner decisions and release gates. Plan/reconcile before implementation; report exact changed requirements, actual tests and remaining limits. Proposed, approved, built, locally tested, published and live-verified are distinct. A source snapshot does not prove live behavior.
+Keep the existing requirement IDs, proposed thresholds, acceptance matrices, recorded decisions and release gates. Plan/reconcile before implementation; report exact changed requirements, actual tests and remaining limits. Proposed, approved, built, locally tested, published and live-verified are distinct. A source snapshot does not prove live behavior.
 
 Keep offline operation, honest missing/held tracking, separate Play/Capture transforms, explicit arming and input release, the original rig/export path, and the scope/cost/privacy decision boundaries. Documentation-only migration runs no camera, game, model, GPU, installer or service.
 

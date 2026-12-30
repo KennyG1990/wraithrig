@@ -1,6 +1,6 @@
 # Partial face tracking
 
-**Status** PARTIAL. Full lane. Real recording replay, synthetic motion and rejection checks, and native window integration passed. The owner's live webcam check remains open.
+**Status** PARTIAL. Full lane. Real recording replay, synthetic motion and rejection checks, and native window integration passed. The live webcam check remains open.
 
 Use the last genuine face mesh to anchor a short-lived pose estimate when MediaPipe returns no usable pose. Detect textured points inside that face, follow them with forward/backward optical flow, and solve a 3D pose from a spatially distributed consensus. Start at 30% of the original selected features plus an absolute minimum. The count is evidence of feature matches and cannot measure visible facial area. A direct comparison to the original frame and conservative motion bounds limit drift. Fresh full detections take over immediately. [OpenCV optical flow](https://docs.opencv.org/4.x/dc/d6b/group__video__track.html) · [OpenCV pose fitting](https://docs.opencv.org/4.x/d9/d0c/group__calib3d.html)
 
@@ -17,7 +17,7 @@ The fallback seeds texture points inside the last detected face and associates t
 - Native Windows Qt and the real camera worker exercised full detection, partial tracking, hold, loss and reacquisition with the video hidden. A paced raw-frame fixture ran at 59.98 received fps with 156 processed, one in flight and zero dropped. Fallback median and p95 were 0.98 ms and 3.16 ms. The FFmpeg fixture also showed all states and reported 26 queue drops; the paced result isolates the worker from that fixture source. Physical-camera throughput with this fallback remains unverified.
 - Forza continues to hold and expire based on the last full detection, with the estimated pose excluded from its input. The fixture checked held and expired states from the same frames that the preview continued to estimate. Live game input was outside this test.
 
-Owner check: Reopen **Open Capture Preview.cmd**, click **Start tracking**, then slowly turn or tilt until the face mesh drops out. Check for **Partial tracking** and an amber face that still moves. Use **Camera preview** to see the matched dots. Briefly cover your whole face and verify the preview holds and then clears. Enable **Record tracking losses** to inspect any troublesome transitions.
+Live check: Reopen **Open Capture Preview.cmd**, click **Start tracking**, then slowly turn or tilt until the face mesh drops out. Check for **Partial tracking** and an amber face that still moves. Use **Camera preview** to see the matched dots. Briefly cover your whole face and verify the preview holds and then clears. Enable **Record tracking losses** to inspect any troublesome transitions.
 
 Suggested commit title: Estimate head motion from partial face tracking.
 
